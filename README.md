@@ -10,4 +10,4 @@ The [OE dataset](https://drive.google.com/drive/folders/1aRME9R4BX2yHghh7Y29VcDb
 From [SynLORIS data, scenes and benchmark results](https://drive.google.com/drive/folders/16h6LfcJMMu1plYdFcDDNhrp2svE0jpgX?usp=sharing) the Blender scene for generating the SynLORIS dataset, the SynLORIS dataset itself and our benchmark results on the OpenLORIS-Object benchmark. (We used the OpenLoris-Object benchmark from [here](https://github.com/lifelong-robotic-vision/OpenLORIS-Object))
 
 ## Acknowledgement
-This software was developed within project no. 2019-1.3.1-KK-2019-00007 (Cyber-Medical Competence Centre, KIKOK), with the support provided from the National Research, Development and Innovation Fund of Hungary, financed under the 2019-1.3.1-KK funding scheme.
+The development of this software carried out between 2021 and August 2024 was implemented within project no. 2019-1.3.1-KK-2019-00007 (Cyber-Medical Competence Centre, KIKOK), with the support provided from the National Research, Development and Innovation Fund of Hungary, financed under the 2019-1.3.1-KK funding scheme.
